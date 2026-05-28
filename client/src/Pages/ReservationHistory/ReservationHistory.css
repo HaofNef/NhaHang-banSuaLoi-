@@ -1,0 +1,72 @@
+/* UserReservations.css */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.table-container {
+    margin-top: 40px;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+    padding: 12px 20px;
+    text-align: left;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.table th {
+    background-color: #f9fafb;
+    color: #4b5563;
+    font-weight: bold;
+}
+
+.table tr:hover {
+    background-color: #f1f5f9;
+}
+
+.table .status {
+    padding: 5px 10px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 500;
+}
+
+.status.waiting {
+    background-color: #f59e0b; /* Yellow */
+}
+
+.status.confirmed {
+    background-color: #10b981; /* Green */
+}
+
+.status.cancelled {
+    background-color: #ef4444; /* Red */
+}
+
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 24px;
+    color: #4b5563;
+}
+
+.no-reservation {
+    text-align: center;
+    font-size: 20px;
+    color: #6b7280;
+    margin-top: 20px;
+}
